@@ -1,0 +1,23 @@
+// only decrease the size of array bt (1) no need to shift
+
+#include<stdio.h>
+int msin (){
+int arr[10],n,i;
+printf("Enter the array size:");
+scanf("%d",&n);
+
+printf("Enter array elements:\n");
+for ( i = 0; i < n ; i++)
+{
+    scanf("%d",&arr[i]);
+}
+n--;
+printf("array after deletion:\n");
+for ( i = 0; i < n ; i++)
+{
+   printf("%d",arr[i]);
+
+}
+  return 0;
+
+}
